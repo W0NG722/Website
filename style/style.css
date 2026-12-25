@@ -1,0 +1,694 @@
+* {
+    font-family: 'Inter', sans-serif;
+}
+body {
+    overflow-x: hidden;
+    position: relative;
+    margin: 0;
+}
+.visuallyhidden {
+    clip: rect(0, 0, 0, 0);
+    overflow: hidden;
+    width: 1px;
+    height: 1px;
+    position: absolute;
+    border: 0;
+    padding: 0;
+    margin: -1px;
+}
+
+/* navbar */
+header {
+    backdrop-filter: saturate(180%) blur(20px);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    background: linear-gradient(180deg, rgba(255, 255, 255, .8) 25%, rgba(255, 255, 255, 0) 150%);
+    width: 100%;
+    position: fixed;
+    z-index: 10;
+}
+header nav {
+    width: 90%;
+    max-width: 980px;
+    height: 96px;
+    position: relative;
+    margin: 0 auto;
+    transition: .3s;
+}
+header nav.scrolled {
+    height: 64px;
+}
+header nav a {
+    cursor: pointer;
+    width: fit-content;
+    height: auto;
+    text-decoration: none;
+}
+header nav a.text-logo {
+    color: #000;
+    width: fit-content;
+    font-family: 'Inter', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -.015em;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin: 0;
+    transition: .3s;
+}
+header nav.scrolled a.text-logo {
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+}
+header nav.scrolled a.text-logo {
+    font-size: 28px;
+}
+header nav a.text-logo:hover {
+    color: #515154;
+}
+
+/* homepage */
+main {
+    width: 100%;
+    height: auto;
+    padding-top: 96px;
+    transition: padding-top 0.3s ease;
+}
+
+/* content */
+main section {
+    width: 90%;
+    max-width: 980px;
+    height: auto;
+    display: block;
+    padding-top: 4em;
+    margin: 0 auto;
+}
+main .headline {
+    cursor: default;
+    color: #000;
+    font-size: 42px;
+    font-weight: 600;
+    letter-spacing: -.005em;
+    margin: 0;
+    margin-bottom: 24px;
+}
+main .subhead {
+    cursor: default;
+    color: #000;
+    font-size: 32px;
+    font-weight: 500;
+    margin: 0;
+    margin-bottom: 16px;
+}
+main p {
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 1.25;
+    margin: 0;
+}
+main hr {
+    margin: 24px 0;
+}
+
+/* slideshow */
+.slideshow {
+    overflow: visible;
+    width: 100%;
+    position: relative;
+    padding: 0;
+    margin: 0 auto;
+}
+.slideshow .slides {
+    scrollbar-width: none;
+    scroll-snap-type: x mandatory;
+    overflow-x: auto;
+    width: 100%;
+    display: flex;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 0 calc((100dvw - 100%) / 2);
+}
+.slideshow .slides .slide {
+    cursor: default;
+    scroll-snap-align: center;
+    aspect-ratio: 4 / 3;
+    background-color: #d2d2d7;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 100%;
+    flex-shrink: 0;
+    position: relative;
+}
+.slideshow .panel {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.slideshow .panel .cover {
+    cursor: pointer;
+    width: calc((100dvw - 100%) / 2); 
+    height: 100%;
+    position: absolute;
+    top: 0;
+    z-index: 1;
+}
+.slideshow .panel .cover.left {
+    background: linear-gradient(270deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, .8));
+    left: 0;
+    transform: translateX(-100%);
+}
+.slideshow .panel .cover.right {
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, .8));
+    right: 0;
+    transform: translateX(100%);
+}
+.slideshow .panel button {
+    cursor: pointer;
+    outline: none;
+    background: transparent;
+    width: 10%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    z-index: 2;
+    padding: 0;
+    border: 0;
+    margin: 0;
+}
+.slideshow .panel button.left {
+    left: 0;
+}
+.slideshow .panel button.right {
+    right: 0;
+}
+.slideshow .panel button i {
+    opacity: 0;
+    color: #fff;
+    font-size: 64px;
+    line-height: 1;
+    transition: .5s;
+}
+.slideshow .panel:hover button i {
+    opacity: 1;
+}
+
+/* education */
+section.education ul.schools {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 0;
+    margin: 0;
+}
+section.education ul.schools li {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+    background: #fff;
+    border: 1px solid #d2d2d7;
+    border-radius: 12px;
+    padding: 24px;
+    transition: all 0.3s ease;
+}
+section.education ul.schools li:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border-color: #86868b;
+}
+section.education ul.schools li img {
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    object-position: center;
+    height: 64px;
+}
+section.education ul.schools li .name {
+    color: #1d1d1f;
+    font-size: 21px;
+    font-weight: 500;
+    margin: 0;
+}
+section.education ul.schools li .course {
+    color: #424245;
+    font-size: 19px;
+    font-weight: 400;
+    margin: 0;
+    margin-top: 4px;
+}
+section.education ul.schools li .date {
+    color: #515154;
+    font-size: 17px;
+    font-weight: 300;
+    margin: 0;
+    margin-top: 6px;
+}
+
+/* experience */
+section.experience a {
+    text-decoration: none;
+}
+section.experience a:hover {
+    text-decoration: underline;
+}
+section.experience ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: start;
+    gap: 8px;
+    padding: 0;
+    margin: 0;
+}
+section.experience ul li {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+    padding: 12px;
+}
+section.experience ul.jobs {
+    gap: 24px;
+    align-items: stretch;
+}
+section.experience ul.jobs li {
+    background: #fff;
+    border: 1px solid #d2d2d7;
+    border-radius: 12px;
+    padding: 24px;
+    transition: all 0.3s ease;
+}
+section.experience ul.jobs li:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border-color: #86868b;
+}
+section.experience ul.jobs li .title,
+section.experience ul.clubs li .name {
+    color: #1d1d1f;
+    font-size: 21px;
+    font-weight: 500;
+    margin: 0;
+}
+section.experience ul.clubs li  .position {
+    color: #1d1d1f;
+    font-size: 19px;
+    font-weight: 400;
+    margin: 0;
+    margin-top: 3px;
+}
+section.experience ul.jobs li .organization,
+section.experience ul.clubs li .organization {
+    color: #424245;
+    font-size: 17px;
+    font-weight: 400;
+    margin: 0;
+    margin-top: 4px;
+}
+section.experience ul.jobs li .date,
+section.experience ul.clubs li .date {
+    color: #515154;
+    font-size: 17px;
+    font-weight: 300;
+    margin: 0;
+    margin-top: 6px;
+}
+section.experience ul.clubs {
+    gap: 24px;
+    align-items: stretch;
+}
+section.experience ul.clubs li.activity-card {
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: space-between;
+    background: #f5f5f7;
+    border-radius: 18px;
+    padding: 24px;
+    gap: 16px;
+}
+section.experience ul.clubs li.activity-card .activity-images {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #e8e8ed;
+}
+section.experience ul.clubs li.activity-card .activity-images img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+section.experience ul.clubs li.activity-card .carousel-track {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+section.experience ul.clubs li.activity-card .carousel-slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s ease;
+}
+section.experience ul.clubs li.activity-card .carousel-slide.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+section.experience ul.clubs li.activity-card .carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.85);
+    color: #1d1d1f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+    transition: background 0.2s ease, transform 0.2s ease;
+    z-index: 2;
+}
+section.experience ul.clubs li.activity-card .carousel-btn:hover {
+    background: #fff;
+    transform: translateY(-50%) scale(1.06);
+}
+section.experience ul.clubs li.activity-card .carousel-btn.prev {
+    left: 12px;
+}
+section.experience ul.clubs li.activity-card .carousel-btn.next {
+    right: 12px;
+}
+section.experience ul.clubs li.activity-card .carousel-dots {
+    position: absolute;
+    bottom: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+    z-index: 2;
+}
+section.experience ul.clubs li.activity-card .carousel-dot {
+    width: 8px;
+    height: 8px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.55);
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+section.experience ul.clubs li.activity-card .carousel-dot.active {
+    background: #fff;
+    transform: scale(1.25);
+}
+@media (max-width: 768px) {
+    section.experience ul.clubs,
+    section.experience ul.jobs {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* projects */
+section.projects ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+}
+section.projects ul li {
+    background: #fff;
+    border: 1px solid #d2d2d7;
+    border-radius: 12px;
+    padding: 24px;
+    transition: all 0.3s ease;
+}
+section.projects ul li:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border-color: #86868b;
+}
+section.projects ul li h3 {
+    color: #1d1d1f;
+    font-size: 21px;
+    font-weight: 600;
+    margin: 0;
+    margin-bottom: 12px;
+}
+section.projects ul li h3 a {
+    color: #0071e3;
+    text-decoration: none;
+}
+section.projects ul li h3 a:hover {
+    text-decoration: underline;
+}
+section.projects ul li p {
+    color: #424245;
+    font-size: 17px;
+    font-weight: 400;
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* languages */
+section.language ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    padding: 0;
+    margin: 0;
+}
+section.language ul li {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 8px;
+    background: #fff;
+    border: 1px solid #d2d2d7;
+    border-radius: 12px;
+    padding: 24px;
+    transition: all 0.3s ease;
+}
+section.language ul li:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border-color: #86868b;
+}
+section.language ul li .name {
+    color: #1d1d1f;
+    font-size: 19px;
+    font-weight: 500;
+    margin: 0;
+}
+section.language ul li .level {
+    color: #424245;
+    font-size: 17px;
+    font-weight: 400;
+    margin: 0;
+}
+
+/* skill */
+section.skill .skill-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+}
+section.skill .skill-card {
+    background: #f5f5f7;
+    padding: 24px;
+    border-radius: 18px;
+    transition: transform 0.3s ease;
+}
+section.skill .skill-card:hover {
+    transform: translateY(-5px);
+}
+section.skill .skill-card .subhead {
+    font-size: 24px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid #d2d2d7;
+    padding-bottom: 8px;
+}
+section.skill .skill-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+section.skill .skill-card ul li {
+    margin-bottom: 12px;
+    font-size: 17px;
+    line-height: 1.4;
+    color: #1d1d1f;
+}
+section.skill .skill-card ul li strong {
+    color: #000;
+    font-weight: 600;
+}
+
+/* footer */
+footer {
+    background-color: #fbfbfd;
+    width: 100%;
+    height: auto;
+    position: relative;
+    z-index: 9;
+    margin-top: 64px;
+}
+footer .content {
+    cursor: default;
+    width: 90%;
+    max-width: 1024px;
+    height: 100%;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0;
+    position: relative;
+    padding: 1em 0;
+    margin: 0 auto;
+}
+footer .content .copyright {
+    color: #6e6e73;
+    font-size: 12px;
+    margin: 0;
+}
+
+/* ==========================================================================
+   Navigation Menu Styles
+   ========================================================================== */
+header nav .nav-menu {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    z-index: 12;
+}
+
+header nav .nav-item {
+    font-size: 15px;
+    font-weight: 500;
+    color: #515154;
+    padding: 8px 16px;
+    border-radius: 20px;
+    transition: all 0.25s cubic-bezier(0.25, 0.8, 0.25, 1);
+    text-decoration: none;
+    cursor: pointer;
+    background-color: transparent;
+}
+
+header nav .nav-item:hover {
+    color: #1d1d1f;
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+header nav .nav-item.active {
+    color: #0071e3;
+    background-color: rgba(0, 113, 227, 0.08);
+    font-weight: 600;
+}
+
+/* Responsiveness for Global Nav */
+@media (max-width: 768px) {
+    header nav {
+        width: 92%;
+    }
+    header nav a.text-logo {
+        font-size: 24px;
+    }
+    header nav.scrolled a.text-logo {
+        font-size: 20px;
+    }
+    header nav .nav-menu {
+        gap: 8px;
+    }
+    header nav .nav-item {
+        font-size: 13px;
+        padding: 6px 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    header nav a.text-logo {
+        display: none; /* Hide on tiny portrait mobile screens to give space */
+    }
+    header nav.scrolled a.text-logo {
+        display: none;
+    }
+    header nav .nav-menu {
+        width: 100%;
+        justify-content: space-around;
+    }
+}
+
+/* ==========================================================================
+   BGM Background Music Player Button
+   ========================================================================== */
+header nav .nav-menu {
+    gap: 12px; /* standard gap to accommodate BGM button */
+}
+
+header nav .bgm-player {
+    display: flex;
+    align-items: center;
+}
+
+header nav .bgm-player-btn {
+    background: transparent;
+    border: none;
+    color: #515154;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.25s cubic-bezier(0.25, 0.8, 0.25, 1);
+    outline: none;
+    padding: 0;
+}
+
+header nav .bgm-player-btn:hover {
+    color: #1d1d1f;
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+header nav .bgm-player-btn.playing {
+    color: #0071e3;
+    background-color: rgba(0, 113, 227, 0.08);
+    animation: pulse-music 2s infinite ease-in-out;
+}
+
+@keyframes pulse-music {
+    0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(0, 113, 227, 0.3); }
+    50% { transform: scale(1.08); box-shadow: 0 0 0 8px rgba(0, 113, 227, 0); }
+    100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(0, 113, 227, 0); }
+}
+
+@media (max-width: 768px) {
+    header nav .bgm-player-btn {
+        width: 30px;
+        height: 30px;
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Bootstrap Icons -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+        <!-- Local config -->
+        <link rel="icon" href="../style/icon.ico">
+        <link rel="stylesheet" href="../style/style.css">
+        <script src="../script/navbar-scrolled.js"></script>
+        <script src="../script/bgm-controller.js"></script>
+        <title>ITE3715 - Chung's website</title>
+        <style>
+            .ite-container {
+                width: 90%;
+                max-width: 980px;
+                margin: 0 auto;
+                padding: 20px 0 60px;
+            }
+
+            .ite-header {
+                margin-bottom: 36px;
+                border-bottom: 1px solid #d2d2d7;
+                padding-bottom: 16px;
+            }
+
+            .ite-header h2 {
+                font-size: 40px;
+                font-weight: 700;
+                color: #1d1d1f;
+                letter-spacing: -0.02em;
+                margin: 0;
+            }
+
+            .ite-header p {
+                font-size: 16px;
+                color: #86868b;
+                margin-top: 6px;
+            }
+
+            .ite-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+                gap: 24px;
+            }
+
+            .ite-card {
+                background: #ffffff;
+                border: 1px solid #e5e5ea;
+                border-radius: 18px;
+                padding: 28px;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                transition: all 0.25s cubic-bezier(0.25, 0.8, 0.25, 1);
+                box-shadow: 0 4px 14px rgba(0, 0, 0, 0.03);
+            }
+
+            .ite-card:hover {
+                transform: translateY(-4px);
+                border-color: #0071e3;
+                box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+            }
+
+            .ite-icon {
+                width: 52px;
+                height: 52px;
+                border-radius: 14px;
+                background: rgba(0, 113, 227, 0.08);
+                color: #0071e3;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 26px;
+                margin-bottom: 18px;
+            }
+
+            .ite-card h3 {
+                font-size: 22px;
+                font-weight: 600;
+                color: #1d1d1f;
+                margin: 0 0 10px 0;
+            }
+
+            .ite-card p {
+                font-size: 15px;
+                color: #515154;
+                line-height: 1.5;
+                margin: 0 0 22px 0;
+                flex-grow: 1;
+            }
+
+            .ite-preview {
+                width: 100%;
+                height: 140px;
+                object-fit: cover;
+                border-radius: 10px;
+                margin-bottom: 18px;
+                border: 1px solid #e5e5ea;
+            }
+
+            .ite-btn {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                gap: 8px;
+                background: #0071e3;
+                color: #ffffff;
+                text-decoration: none;
+                font-size: 14px;
+                font-weight: 600;
+                padding: 11px 18px;
+                border-radius: 20px;
+                transition: all 0.2s ease;
+                width: fit-content;
+            }
+
+            .ite-btn:hover {
+                background: #0077ed;
+                box-shadow: 0 4px 12px rgba(0, 113, 227, 0.25);
+            }
+        </style>
+    </head>
+
+    <body>
+        <h1 class="visuallyhidden">ITE3715 Project Materials</h1>
+        <!-- Navigation -->
+        <header>
+            <nav id="globalnav" translate="no">
+                <a href="../index.html" target="_self" class="text-logo" title="aka YKHN C.">Chung's website</a>
+                <div class="nav-menu">
+                    <a href="../index.html" class="nav-item">Home</a>
+                    <a href="./index.html" class="nav-item active">ITE3715</a>
+                    <a href="../Base%20CV.pdf" class="nav-item" download>CV</a>
+                    <div class="bgm-player">
+                        <button id="bgm-toggle-btn" class="bgm-player-btn" title="Play Music">
+                            <i class="bi bi-music-note-beamed"></i>
+                        </button>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Content -->
+        <main>
+            <section class="slideshow" style="padding-top: 2em; display: block;">
+                <div class="ite-container">
+                    <div class="ite-header">
+                        <h2>ITE3715</h2>
+                        <p>Hero Now: Get over it &mdash; Group G Project Materials, with original style and original taste.</p>
+                    </div>
+
+                    <div class="ite-grid">
+                        <!-- Part 1: Word Document -->
+                        <article class="ite-card">
+                            <div>
+                                <div class="ite-icon">
+                                    <i class="bi bi-file-earmark-word"></i>
+                                </div>
+                                <h3>Game Design Document</h3>
+                                <p>ITE3715 Game Design Document Template (Group G) in Microsoft Word format.</p>
+                            </div>
+                            <a href="./ITE3715%20Game%20Design%20Document%20Template%20Group%20G.docx" class="ite-btn" download>
+                                <i class="bi bi-download"></i> Download Word File
+                            </a>
+                        </article>
+
+                        <!-- Part 2: Original Website -->
+                        <article class="ite-card">
+                            <div>
+                                <div class="ite-icon">
+                                    <i class="bi bi-globe"></i>
+                                </div>
+                                <h3>Original Website</h3>
+                                <img src="./gameplay.png" alt="Hero Now: Get over it gameplay screenshot" class="ite-preview">
+                                <p>The original <em>Hero Now: Get over it</em> game introduction web page.</p>
+                            </div>
+                            <a href="./Hero%20Now-Get%20over%20it.html" class="ite-btn" target="_blank" rel="noopener">
+                                <i class="bi bi-box-arrow-up-right"></i> Open Website
+                            </a>
+                        </article>
+
+                        <!-- Part 3: Unity WebGL Game -->
+                        <article class="ite-card">
+                            <div>
+                                <div class="ite-icon">
+                                    <i class="bi bi-controller"></i>
+                                </div>
+                                <h3>Unity WebGL Game</h3>
+                                <p>Play <em>Hero Now - Get over it</em> (v1.1) directly in the browser via Unity WebGL.</p>
+                            </div>
+                            <a href="./unityGame/index.html" class="ite-btn" target="_blank" rel="noopener">
+                                <i class="bi bi-play-fill"></i> Launch Game
+                            </a>
+                        </article>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer id="footer">
+            <section class="content" style="flex-direction: row;">
+                <p class="copyright">Copyright &copy; 2005-<span id="currentYear"></span> Chang Yuk Hon (aka YKHN C.) All rights reserved.</p>
+            </section>
+        </footer>
+
+        <script>
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+        </script>
+    </body>
+</html>

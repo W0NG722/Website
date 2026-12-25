@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Bootstrap -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Noto+Sans+HK:wght@100;300;400;500;700;900&family=Noto+Serif+HK:wght@200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+        <!-- Local config -->
+        <link rel="icon" href="./style/icon.ico">
+        <link rel="stylesheet" href="./style/style.css">
+        <script src="./script/script.js"></script>
+        <script src="./script/navbar-scrolled.js"></script>
+        <script src="./script/bgm-controller.js"></script>
+        <title>Chung's website</title>
+    </head>
+
+    <body>
+        <h1 class="visuallyhidden">About Chang Yuk Hon</h1>
+        <!-- Navigation -->
+        <header>
+            <nav id="globalnav" translate="no">
+                <a href="./index.html" target="_self" class="text-logo" title="aka YKHN C.">Chung's website</a>
+                <div class="nav-menu">
+                    <a href="./index.html" class="nav-item active">Home</a>
+                    <a href="./ITE3715/index.html" class="nav-item">ITE3715</a>
+                    <a href="./Base%20CV.pdf" class="nav-item" download>CV</a>
+                    <div class="bgm-player">
+                        <button id="bgm-toggle-btn" class="bgm-player-btn" title="Play Music">
+                            <i class="bi bi-music-note-beamed"></i>
+                        </button>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <!-- Content -->
+        <main>
+            <!-- Slideshow -->
+            <section class="slideshow"> 
+                <div class="panel">
+                    <button class="left" id="previousSlide"><i class="bi bi-chevron-compact-left"></i></button>
+                    <button class="right" id="nextSlide"><i class="bi bi-chevron-compact-right"></i></button>
+                    <span class="left cover" id="leftSlide"></span>
+                    <span class="right cover" id="rightSlide"></span>
+                </div>
+                <!-- <div class="slides" id="slides"> -->
+                    <!-- <div class="slide" style="background-image: url(./image/slides/DSCF0012.jpg);"></div> -->
+                <!-- </div> -->
+                <script src="./script/slide-control.js"></script>
+            </section>
+            <!-- Introduce -->
+            <section class="about" id="about">
+                <h2 class="headline">About Me</h2>
+                <p>I am Lau Wai Chung, a dedicated IT student with strong problem solving abilities and a proven capacity to excel in dynamic, fast-paced environments. Eager to secure a job position in a IT company to apply expertise in technical support delivery, and efficient data center operations, network design and implementation and cloud application development.</p><br>
+                <p>Beyond academics, I believe in maintaining a healthy balance between hard work and personal well-being. I enjoy collaborating with classmates on innovative projects while also taking time to recharge and stay motivated. Through leadership roles in various group projects and participation in volunteer work, I have strengthened my interpersonal, communication, and teamwork skills, which have prepared me to contribute effectively in both academic and professional environments.</p><br>
+            </section>
+            <!-- Skills -->
+            <section class="skill" id="skills">
+                <h2 class="headline">Skills & Certifications</h2>
+                <div class="skill-grid">
+                    <div class="skill-card">
+                        <h3 class="subhead">Technical Skills</h3>
+                        <ul>
+							<li><strong>- System Administration:</strong> Linux, SQL Database Management, System Administration</li>
+                            <li><strong>- Cloud Platforms:</strong> AWS, Google Cloud Platform (GCP), with expertise in cloud architecture and deployment</li>
+                            <li><strong>- Programming:</strong> Python,web development</li>
+                            <li><strong>- AI & Development:</strong> Generative AI, Google Gemini, web AI applications</li>
+                        </ul>
+                    </div>
+                    <div class="skill-card">
+                        <h3 class="subhead">Soft Skills</h3>
+                        <ul>
+                            <li>- Team Leadership & Project Management</li>
+                            <li>- Collaborative Problem Solving</li>
+                            <li>- Interpersonal Communication (Cantonese native, English professional proficiency)</li>
+                        </ul>
+                    </div>
+                    <div class="skill-card">
+                        <h3 class="subhead">Certifications</h3>
+                        <ul>
+                            <li>- Red Hat Enterprise Linux Automation with Ansible (RH294 - RHA)</li>
+                            <li>- Red Hat OpenShift Administration I: Operating a Production Cluster (DO180 - RHA)</li>
+							<li>- 2024 Red Hat Academy - Program Learner</li>
+                            <li>- Other industry certifications in cloud computing and development</li>
+							<li>- QAS security certificate</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            <!-- Education -->
+            <section class="education" id="edu">
+                <h2 class="headline">Education</h2>
+                <ul class="schools">
+					<li>
+                        <img src="image/edu/polyu.jpg" alt="Polyu Logo">
+                        <div>
+                            <h3 class="name">The Hong Kong Polytechnic University</h3>
+                            <p class="course">Bachelor of Science (Honours) Scheme in Computing and AI</p>
+                            <p class="date">2026 - 2028 (Expected) </p>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="image/edu/hkiit.png" alt="HKIIT Logo">
+                        <div>
+                            <h3 class="name">Hong Kong Institute of Information Technology (HKIIT at IVE Lee Wai Lee)</h3>
+                            <p class="course">Higher Diploma in Cloud and Data Centre Administration</p>
+                            <p class="date">2024 - 2026</p>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="image/edu/ive.png" alt="IVE Logo">
+                        <div>
+                            <h3 class="name">Hong Kong Institute of Vocational Education (Kwun Tong)</h3>
+                            <p class="course">Diploma of Foundation Studies</p>
+                            <p class="date">2023 - 2024</p>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+            <!-- Projects -->
+            <section class="projects" id="projects">
+                <h2 class="headline">Projects</h2>
+                <ul>
+                    <li>
+                        <h3>Higher Diploma Final Year Project</h3>
+                        <p>Developed humanoid robot project with groupmate.</p>
+                    </li>
+					<li>
+                        <h3><a href="./ITE3715/index.html">Foundation Diploma Final Year Project(ITE3715)</a></h3>
+                        <p>Developed Unity game and website with groupmate.</p>
+                    </li>
+                </ul>
+            </section>
+            <!-- Activities -->
+            <section class="experience column2" id="exp">
+                <h2 class="headline">Extra-curricular Activities</h2>
+                <ul class="clubs">
+                    <li class="activity-card">
+                        <div>
+                            <h3 class="name">AWS Community Day 2026</h3>
+                            <h4 class="position">Attendee</h4>
+							<p class="date">24/10/26</p>
+                            <p class="organization">Attended AWS Community Day 2026</p>
+                        </div>
+                        <div class="activity-images">
+                            <img src="./image/aws%20community%20day%202026.jpg" alt="AWS Community Day 2026">
+                        </div>
+                    </li>
+                    <li class="activity-card">
+                        <div>
+                            <h3 class="name">Ebenezer School GitHub Copilot AI Tutor</h3>
+                            <h4 class="position">AI Tutor</h4>
+							<p class="date">18/06/26</p>
+                            <p class="organization">Guided staff in using GitHub Copilot, explaining AI-assisted development concepts in an accessible, practical way.</p>
+                        </div>
+                        <div class="activity-images activity-carousel" data-carousel>
+                            <div class="carousel-track">
+                                <img src="./image/helper/1781846923601.jpg" alt="At Ebenezer New Hope School" class="carousel-slide active">
+                                <img src="./image/helper/1781846923770.jpg" alt="GitHub Copilot AI tutor session" class="carousel-slide">
+                            </div>
+                            <button type="button" class="carousel-btn prev" aria-label="Previous image">
+                                <i class="bi bi-chevron-left"></i>
+                            </button>
+                            <button type="button" class="carousel-btn next" aria-label="Next image">
+                                <i class="bi bi-chevron-right"></i>
+                            </button>
+                            <div class="carousel-dots" aria-label="Image indicators">
+                                <button type="button" class="carousel-dot active" aria-label="Show image 1"></button>
+                                <button type="button" class="carousel-dot" aria-label="Show image 2"></button>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+            <!-- Experience -->
+            <section class="experience column2" id="exp">
+                <h2 class="headline">Working Experience</h2>
+                <ul class="jobs">
+                    <li>
+                        <div>
+                            <h3 class="title">Security guard</h3>
+                            <p class="organization">Professional Security Services Ltd</p>
+                            <p class="date">12/2022 - 11/2026</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div>
+                            <h3 class="title">Sales assistant</h3>
+                            <p class="organization">Circle K</p>
+                            <p class="date">07/2022 - 03/2025</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div>
+                            <h3 class="title">Security guard</h3>
+                            <p class="organization">Creative Property Services Consultants Ltd</p>
+                            <p class="date">03/2024 - 09/2024</p>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+            <!-- Languages -->
+            <section class="language" id="languages">
+                <h2 class="headline">Languages</h2>
+                <ul>
+                    <li>
+                        <div class="info">
+                            <h3 class="name">Cantonese</h3>
+                            <p class="level">Native</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="info">
+                            <h3 class="name">English & Business English</h3>
+                            <p class="level">Fluent</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="info">
+                            <h3 class="name">Mandarin</h3>
+                            <p class="level">Fluent</p>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+        </main>
+        <!-- Footer -->
+        <footer id="footer">
+            <section class="content" style="flex-direction: row;">
+                <p class="copyright">Copyright &copy; 2005-<span id="currentYear"></span> Chang Yuk Hon (aka YKHN C.) All rights reserved.</p>
+                <p class="copyright">Last updated: 25/12/26</p>
+            </section>
+        </footer>
+    </body>
+</html>
